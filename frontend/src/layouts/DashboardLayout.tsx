@@ -70,7 +70,7 @@ const DashboardLayout: React.FC<{ children: React.ReactNode }> = ({ children }) 
         <div className="flex items-center gap-2">
           <Heart className="w-6 h-6 text-red-500 fill-red-500 animate-pulse" />
           <span className="font-display font-bold text-lg tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-indigo-500">
-            HeartSense AI
+            MedicoH AI
           </span>
         </div>
         <button 
@@ -89,7 +89,7 @@ const DashboardLayout: React.FC<{ children: React.ReactNode }> = ({ children }) 
               <div className="flex items-center justify-between mb-8 px-2">
                 <div className="flex items-center gap-2">
                   <Heart className="w-5 h-5 text-red-500 fill-red-500" />
-                  <span className="font-display font-bold tracking-tight text-slate-900 dark:text-white">HeartSense AI</span>
+                  <span className="font-display font-bold tracking-tight text-slate-900 dark:text-white">MedicoH AI</span>
                 </div>
                 <button onClick={() => setMobileMenuOpen(false)} className="text-slate-400 hover:text-slate-200">
                   <X className="w-5 h-5" />
@@ -150,7 +150,7 @@ const DashboardLayout: React.FC<{ children: React.ReactNode }> = ({ children }) 
           <div className="flex items-center gap-2 mb-10 px-2">
             <Heart className="w-6 h-6 text-red-500 fill-red-500 animate-pulse" />
             <span className="font-display font-bold text-xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-indigo-500">
-              HeartSense AI
+              MedicoH AI
             </span>
           </div>
           

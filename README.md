@@ -1,1 +1,1 @@
-# HeartSense-Ai
+# MedicoH AI

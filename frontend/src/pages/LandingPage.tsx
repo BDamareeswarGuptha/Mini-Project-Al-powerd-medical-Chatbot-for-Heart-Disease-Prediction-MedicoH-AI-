@@ -67,7 +67,7 @@ const LandingPage: React.FC = () => {
           <div className="flex items-center gap-2">
             <Heart className="w-6 h-6 text-red-500 fill-red-500 animate-pulse" />
             <span className="font-display font-bold text-xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-indigo-400">
-              HeartSense AI
+              MedicoH AI
             </span>
           </div>
           
@@ -181,7 +181,7 @@ const LandingPage: React.FC = () => {
         <div className="text-center mb-16">
           <h2 className="font-display font-bold text-3xl md:text-4xl">Clinical Endorsements</h2>
           <p className="mt-3 text-slate-400 max-w-md mx-auto text-sm">
-            Read how HeartSense AI can augment clinical workflows and support preventative cardiovascular monitoring.
+            Read how MedicoH AI can augment clinical workflows and support preventative cardiovascular monitoring.
           </p>
         </div>
         
@@ -191,7 +191,7 @@ const LandingPage: React.FC = () => {
               {[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 fill-amber-400" />)}
             </div>
             <p className="text-slate-300 text-sm md:text-base leading-relaxed italic">
-              "HeartSense AI is an impressive screening companion. The speed with which the Vision Transformer scans local abnormalities in ECGs is exceptional. It helps filter patients needing emergency priority."
+              "MedicoH AI is an impressive screening companion. The speed with which the Vision Transformer scans local abnormalities in ECGs is exceptional. It helps filter patients needing emergency priority."
             </p>
             <div className="flex items-center gap-3.5 mt-6 border-t border-slate-800 pt-5">
               <div className="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center font-bold text-slate-300 text-xs">
@@ -258,7 +258,7 @@ const LandingPage: React.FC = () => {
                 Is my health data protected?
               </h3>
               <p className="mt-3 text-slate-400 text-xs md:text-sm leading-relaxed pl-7">
-                Yes. HeartSense AI implements robust security layers: secure password hashing (Bcrypt), JWT-based session security, local file sanitization, and strict database isolation so that user uploads are only visible to the respective account.
+                Yes. MedicoH AI implements robust security layers: secure password hashing (Bcrypt), JWT-based session security, local file sanitization, and strict database isolation so that user uploads are only visible to the respective account.
               </p>
             </div>
           </div>
@@ -281,7 +281,7 @@ const LandingPage: React.FC = () => {
                 <Mail className="w-5 h-5" />
               </div>
               <p className="text-xs font-semibold text-white uppercase tracking-wider">Email Us</p>
-              <p className="text-sm text-slate-400 mt-1">support@heartsenseai.com</p>
+              <p className="text-sm text-slate-400 mt-1">support@medicohai.com</p>
             </div>
             
             <div className="flex flex-col items-center">
@@ -308,8 +308,8 @@ const LandingPage: React.FC = () => {
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
             <Heart className="w-5 h-5 text-red-500/60 fill-red-500/20" />
-            <span className="font-display font-bold text-slate-400">HeartSense AI</span>
-            <span>© 2026 HeartSense AI, Inc. All rights reserved.</span>
+            <span className="font-display font-bold text-slate-400">MedicoH AI</span>
+            <span>© 2026 MedicoH AI, Inc. All rights reserved.</span>
           </div>
           
           <div className="flex gap-6">

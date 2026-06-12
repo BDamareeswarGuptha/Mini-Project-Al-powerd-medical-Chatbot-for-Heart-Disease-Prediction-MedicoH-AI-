@@ -62,7 +62,7 @@ const RegisterPage: React.FC = () => {
           <Link to="/" className="inline-flex items-center gap-2.5">
             <Heart className="w-8 h-8 text-red-500 fill-red-500 animate-pulse" />
             <span className="font-display font-extrabold text-2xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-indigo-400">
-              HeartSense AI
+              MedicoH AI
             </span>
           </Link>
           <h2 className="mt-4 font-display font-bold text-xl text-slate-200">Get Started</h2>
